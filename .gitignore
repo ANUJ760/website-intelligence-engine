@@ -22,6 +22,7 @@ data/
 *.db-journal
 *.db-wal
 *.db-shm
+celerybeat-schedule*
 backend/storage/
 /storage/
 
